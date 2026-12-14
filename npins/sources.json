@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "77e1cfa0e2cddb888d4f788cb3636e1527953ff5",
-      "url": "https://github.com/shaogme/dot-base/archive/77e1cfa0e2cddb888d4f788cb3636e1527953ff5.tar.gz",
-      "hash": "sha256-dV6V12U3vV0dsYPcTmLwRILcn8xShaOvNXFzPks8Z6A="
+      "revision": "2fbd893d9192ab9fa476a22ac9faa6ab9940b09a",
+      "url": "https://github.com/shaogme/dot-base/archive/2fbd893d9192ab9fa476a22ac9faa6ab9940b09a.tar.gz",
+      "hash": "sha256-UoJWkQ4p1HAyYqVjc0vhtxrlsNkYurSuIb9aAlbke8w="
     },
     "nixos-unstable": {
       "type": "Channel",
