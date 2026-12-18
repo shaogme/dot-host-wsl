@@ -17,8 +17,8 @@
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143173.0e38b80e8995/nixexprs.tar.xz",
-      "hash": "sha256-Tc0WyYoS6/KxHqm+f/ooxVXN+gkCKskTbI52wMeiFdI="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz",
+      "hash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds="
     },
     "nixos-wsl": {
       "type": "Git",
@@ -37,8 +37,8 @@
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1143038.082643466abd/nixexprs.tar.xz",
-      "hash": "sha256-rrESBejJ76eo7ISTjkVgk3qG+mdCPpFF0JBjiuhNygU="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.xz",
+      "hash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4="
     }
   },
   "version": 8
