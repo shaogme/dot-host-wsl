@@ -29,9 +29,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "6a2ea98aec4075b2f2c255c75727f77fee7783ff",
-      "url": "https://github.com/nix-community/NixOS-WSL/archive/6a2ea98aec4075b2f2c255c75727f77fee7783ff.tar.gz",
-      "hash": "sha256-v1KzB3kZJOVwoT+qkSR74HQUAibiY2IwQQ2b5mkOLv0="
+      "revision": "25bb10e2517a35bcb1415aa962fd0fe36e584ca5",
+      "url": "https://github.com/nix-community/NixOS-WSL/archive/25bb10e2517a35bcb1415aa962fd0fe36e584ca5.tar.gz",
+      "hash": "sha256-COL4jEWgB6NIbF2QJkcL0/aKqn+97DN2mds1YWVi2uE="
     },
     "nixpkgs": {
       "type": "Channel",
