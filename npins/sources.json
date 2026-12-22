@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "2fbd893d9192ab9fa476a22ac9faa6ab9940b09a",
-      "url": "https://github.com/shaogme/dot-base/archive/2fbd893d9192ab9fa476a22ac9faa6ab9940b09a.tar.gz",
-      "hash": "sha256-UoJWkQ4p1HAyYqVjc0vhtxrlsNkYurSuIb9aAlbke8w="
+      "revision": "2d66260b4cef731e79385cde195832913523f1c5",
+      "url": "https://github.com/shaogme/dot-base/archive/2d66260b4cef731e79385cde195832913523f1c5.tar.gz",
+      "hash": "sha256-EossRANTPdSTWCvgtmh1AfOOmk0p1oG1GfjzorfPQfw="
     },
     "nixos-unstable": {
       "type": "Channel",
@@ -29,9 +29,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "25bb10e2517a35bcb1415aa962fd0fe36e584ca5",
-      "url": "https://github.com/nix-community/NixOS-WSL/archive/25bb10e2517a35bcb1415aa962fd0fe36e584ca5.tar.gz",
-      "hash": "sha256-COL4jEWgB6NIbF2QJkcL0/aKqn+97DN2mds1YWVi2uE="
+      "revision": "b0fdca8b1dd85a060ac50b562b50bfc14257b12a",
+      "url": "https://github.com/nix-community/NixOS-WSL/archive/b0fdca8b1dd85a060ac50b562b50bfc14257b12a.tar.gz",
+      "hash": "sha256-Q2lhufIeUwQ0gkmn0dGq5lFa8M0N1G5fwSHHD6ZSsww="
     },
     "nixpkgs": {
       "type": "Channel",
